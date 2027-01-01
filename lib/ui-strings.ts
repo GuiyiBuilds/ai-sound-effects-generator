@@ -17,6 +17,11 @@
 
 /** Every string the site's code uses, in the primary language. */
 const primary = {
+  msgEmail:"Your email",msgText:"Describe the issue",msgSend:"Send message",msgWait:"Sending…",msgDone:"Message sent.",msgFail:"Could not send. Check your email and message, then retry.",
+  mailLabel:"Your email",msgLabel:"Write your message",sendingMsg:"Sending…",sendMsg:"Send message",msgOk:"Message received.",contactFailure:"Could not send. Check your email and connection and retry.",
+  scenes:"Soft rain on a tin roof, no thunder|Two wooden knocks at the door|Quick airy whoosh|Bright metal bell",sounds:"YouTube|Story|Podcast|Game",soundStorage:"Allow browser storage and check available space.",soundBad:"Describe a sound in English and enter 1–30 whole seconds.",soundBlocked:"Describe an original sound without voice cloning or music or film imitation.",soundQuota:"Daily limit reached. Come back tomorrow or replay your saved takes.",soundError:"Could not render audio. Close other tabs and retry.",promptSound:"Describe your sound",sceneLabel:"Scene",secs:"Duration (seconds)",loopSound:"Loop",loopYes:"On",loopNo:"Off",cancelSound:"Cancel",runSound:"Generate",undoSound:"Undo preset",savedSounds:"Saved takes",soundMethod:"Local procedural synthesis · 3 free sets per day · Noncommercial previews",soundBusy:"Generating take",ofFour:"of 4",soundEmpty:"Save a take to replay it here.",removeSound:"Remove",soundDone:"Four takes",samplesTitle:"Sample previews",soundUse:"Use sample",
+  takeName:"Take",soundPlay:"Play",soundPause:"Pause",soundSeek:"Seek",soundSave:"Save on this device",soundDelete:"Delete",soundReuse:"Reuse settings",soundAudioError:"Playback failed. Try again or download WAV.",soundLoadError:"The MP3 encoder could not load. Check your connection and retry.",soundFileError:"Export failed. Try again or choose WAV.",soundExport:"Encoding…",soundRights:"Noncommercial preview",soundWav:"WAV",soundMp3:"MP3",soundThree:"3 passes",soundOnce:"1 pass",
+  skipSound:"Skip to content",soundMenu:"Menu",soundBrand:"AI Sound Effects Generator", soundAbout:"About",soundContact:"Contact",
   // toolStart: "Start",
   // toolErrorTooLarge: "This file is over {limit}. Trim it or pick a smaller one.",
 } satisfies Record<string, string>;

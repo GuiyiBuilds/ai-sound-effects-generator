@@ -1,42 +1,50 @@
 {
-  "title": "Privacy Policy | AI Sound Effects Generator",
-  "description": "Find out where sound generation happens, what the contact form sends and how to request removal of a message.",
-  "h1": "Privacy policy",
-  "heroText": "AI Sound Effects Generator processes your scene description and creates the audio locally in your browser.",
+  "title": "Privacy Policy — AI Sound Effects Generator",
+  "description": "Privacy Policy for AI Sound Effects Generator: data practices, commitments, and how to reach the operator.",
+  "h1": "Privacy Policy",
+  "heroText": "This page states the privacy policy for AI Sound Effects Generator. Practices change only after this page is updated.",
   "ctas": [],
   "sections": [
     {
-      "id": "device",
-      "title": "Saved sounds",
-      "body": "Anyone with access to your browser profile may be able to play saved takes. See [cookies and site storage](/cookies/) to manage them on a shared device."
+      "id": "data-categories",
+      "title": "Data Categories",
+      "body": "This site processes the following categories of data: What a visitor gives the tool (files, text, settings) (source: the visitor; purpose: to do the job the visitor asked for; retention: only for the request; not kept after it unless the visitor saves it; processor: the visitor's own browser; legal basis: contract). No personal data beyond what is listed here is collected. To learn which pages help visitors, the live site counts page views and clicks in aggregate. These counts use no cookies, no visitor or session identifier and no storage on your device; individual counts are not linked to each other or to you, and browsers that send Do Not Track or Global Privacy Control are not counted."
     },
     {
-      "id": "messages",
-      "title": "Messages to the owner",
-      "body": "The site stores the message and contact details you send through the form so the owner can investigate your question and respond. Only include a scene description if you’re comfortable sharing it."
+      "id": "processors",
+      "title": "Processors",
+      "body": "Who processes this data: the visitor's own browser handles What a visitor gives the tool (files, text, settings). No other party receives it."
     },
     {
-      "id": "requests",
-      "title": "Access and deletion",
-      "body": "To ask for a copy, correction or deletion of a support message, [send a privacy request](/contact/) with enough information to locate it."
+      "id": "retention",
+      "title": "Retention",
+      "body": "How long each kind of data is kept: What a visitor gives the tool (files, text, settings): only for the request; not kept after it unless the visitor saves it. When that period ends, the data is deleted."
+    },
+    {
+      "id": "rights-contact",
+      "title": "Rights/Contact",
+      "body": "You may ask what data relates to you, request corrections, or request deletion. Use the contact options available on this site; the operator responds within a reasonable time."
+    },
+    {
+      "id": "non-affiliation",
+      "title": "Non-Affiliation",
+      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
+    },
+    {
+      "id": "your-files",
+      "title": "Your Files",
+      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as its length, format and whether it succeeded), never a file's content or name."
+    },
+    {
+      "id": "logs",
+      "title": "Service logs and support",
+      "body": "Service logs are retained for 90 days. The contact form sends your email and message to support for storage and a reply. [Contact us](/contact/) to request deletion."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    "itemListElement": [
-      {
-        "@type": "ListItem",
-        "position": 1,
-        "name": "AI Sound Effects Generator",
-        "item": "https://site.example/"
-      },
-      {
-        "@type": "ListItem",
-        "position": 2,
-        "name": "Privacy",
-        "item": "https://site.example/privacy/"
-      }
-    ]
+    "@type": "WebPage",
+    "name": "Privacy Policy",
+    "dateModified": "2027-01-01"
   }
 }

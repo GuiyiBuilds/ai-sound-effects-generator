@@ -1,0 +1,9 @@
+import type {NativeRouteProps} from '../native/registry'
+import {uiStringsFor} from '../../lib/ui-strings'
+import {SiteEvents} from '../SiteEvents'
+type Props=Pick<NativeRouteProps,'config'|'route'>
+function Brand({config}:Props){return <a href="/" className="soundBrand"><img width="38" height="38" src={config.brandLogo||undefined} alt=""/>{uiStringsFor(config.language).soundBrand}</a>}
+export function SiteHeader(props:Props){const {config,route}=props,t=uiStringsFor(config.language)
+const links=[...config.nav,{href:'/about/',label:t.soundAbout},{href:'/contact/',label:t.soundContact}].map(l=><a key={l.href} href={l.href} aria-current={route.path===l.href?'page':undefined}>{l.label}</a>)
+return <><SiteEvents/><a className="soundSkip" href="#main">{t.skipSound}</a><header className="ss-header ss-lines"><div className="ss-header-row"><Brand {...props}/><nav className="ss-cluster soundWide">{links}</nav><details className="soundMenu"><summary>{t.soundMenu}</summary><nav>{links}</nav></details></div></header></>}
+export function SiteFooter(props:Props){const {config}=props;return <footer className="ss-footer ss-lines"><div className="ss-footer-row"><div className="ss-footer-columns"><Brand {...props}/>{config.footerGroups?.map(g=><div key={g.title}><strong>{g.title}</strong>{g.links.map(l=><a key={l.href} href={l.href}>{l.label}</a>)}</div>)}</div><div className="ss-footer-small">© {uiStringsFor(config.language).soundBrand} · {config.footerNote}</div></div></footer>}

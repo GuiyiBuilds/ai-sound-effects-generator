@@ -16,8 +16,12 @@
     "cf-preview": "opennextjs-cloudflare preview"
   },
   "dependencies": {
+    "@breezystack/lamejs": "^1.2.7",
+    "@fontsource/barlow-condensed": "^6.0.3",
+    "@fontsource/dm-sans": "^6.0.2",
     "@opennextjs/cloudflare": "1.20.16",
     "fflate": "0.8.3",
+    "idb": "^8.0.4",
     "next": "16.4.5",
     "pdfjs-dist": "6.3.289",
     "react": "19.2.7",
