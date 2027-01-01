@@ -1,10 +1,8 @@
 'use client'
 import {useState,useRef,useEffect} from 'react'
-import {openDB} from 'idb'
 import type {UiStrings} from '../../lib/ui-strings'
 import {render,Take,rate} from './audio'
 import Player from './Player'
-const storage=()=>openDB('sound-library',1,{upgrade(db){db.createObjectStore('takes')}})
 export default function Generator({u}:{u:UiStrings}){
  const scenes=u.scenes.split('|'),names=u.sounds.split('|')
  const [form,set]=useState({scene:scenes[0],duration:'3',loop:'on',preset:0}),[undo,remember]=useState<typeof form>(),[takes,show]=useState<Take[]>([]),[saved,store]=useState<Take[]>([]),[open,toggle]=useState(false),[step,progress]=useState(0),[error,warn]=useState(''),[samples,fill]=useState<Take[]>([])
@@ -26,3 +24,16 @@ export default function Generator({u}:{u:UiStrings}){
  <div data-tool-output>{!!takes.length&&<><strong>{u.soundDone}</strong> · {takes[0].scene}{takes.map(t=><Player key={t.id} t={t} u={u} saved={saved.some(x=>x.id===t.id)} save={()=>save(t)}/>)}</>}</div>
  {!takes.length&&<div data-shipsite-sample><h2>{u.samplesTitle}</h2>{samples.map((t,i)=><article key={i}><b>{names[i]}</b> · {t.scene}<Player t={t} u={u}/><button disabled={!!step} onClick={()=>load(t.scene,i)}>{u.soundUse}</button></article>)}</div>}
  </div>}
+function storage(){
+ return new Promise<{getAll:(s:string)=>Promise<Take[]>;put:(s:string,t:Take,key:string)=>Promise<unknown>;delete:(s:string,key:string)=>Promise<unknown>}>((resolve,reject)=>{
+ const req=indexedDB.open('sound-library',1)
+ req.onupgradeneeded=()=>req.result.createObjectStore('takes')
+ req.onerror=()=>reject(req.error)
+ req.onsuccess=()=>{
+ function run<T>(s:string,fn:(store:IDBObjectStore)=>IDBRequest<T>){return new Promise<T>((ok,fail)=>{
+ const tx=req.result.transaction(s,'readwrite'),op=fn(tx.objectStore(s));tx.oncomplete=()=>ok(op.result);tx.onabort=()=>fail(tx.error)
+ })}
+ resolve({getAll:s=>run(s,b=>b.getAll()),put:(s,t,k)=>run(s,b=>b.put(t,k)),delete:(s,k)=>run(s,b=>b.delete(k))})
+ }
+ })
+}
