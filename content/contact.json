@@ -1,0 +1,55 @@
+{
+  "title": "Contact Support | AI Sound Effects Generator",
+  "description": "Report a playback problem, suggest a sound, ask about commercial credits or request deletion of a support message.",
+  "h1": "Contact support",
+  "heroText": "Use the form to write to the site owner. Include a reply address if you need an answer; there’s no fixed response time.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "details",
+      "title": "What to include",
+      "body": "Leave out passwords, payment details and confidential project names.",
+      "items": [
+        {
+          "title": "Unexpected sound or playback error",
+          "body": "Share the scene or preset, duration, browser and what you expected. Describe what you heard instead and when it happened."
+        },
+        {
+          "title": "Feature request",
+          "body": "Describe the edit you couldn’t finish and the result you wanted."
+        },
+        {
+          "title": "Pricing or usage rights",
+          "body": "Name the option on the [pricing page](/pricing/) and explain where you plan to publish the sound."
+        },
+        {
+          "title": "Privacy or deletion",
+          "body": "Identify the message by date and reply address, then say what you want changed or removed. See the [privacy policy](/privacy/) for details."
+        }
+      ]
+    },
+    {
+      "id": "recovery",
+      "title": "Missing takes",
+      "body": "Support can’t recover a take erased from your browser. Check your downloads for a separate copy."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "AI Sound Effects Generator",
+        "item": "https://site.example/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Contact",
+        "item": "https://site.example/contact/"
+      }
+    ]
+  }
+}

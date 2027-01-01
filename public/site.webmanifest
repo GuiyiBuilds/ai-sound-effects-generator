@@ -1,0 +1,16 @@
+{
+  "name": "AI Sound Effects Generator",
+  "short_name": "AI Sound Effects Generat",
+  "description": "Describe a scene, set the duration and hear your loop three times. Download a WAV or MP3 preview. Free daily noncommercial use in your browser.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#afd9ff",
+  "theme_color": "#afd9ff",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

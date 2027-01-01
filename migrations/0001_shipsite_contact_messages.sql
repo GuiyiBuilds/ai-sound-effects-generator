@@ -1,0 +1,2 @@
+CREATE TABLE IF NOT EXISTS shipsite_contact_messages (id TEXT PRIMARY KEY NOT NULL, name TEXT CHECK(name IS NULL OR length(name)<=100), email TEXT NOT NULL CHECK(length(email) BETWEEN 3 AND 254), message TEXT NOT NULL CHECK(length(trim(message)) BETWEEN 1 AND 4000), created_at TEXT NOT NULL DEFAULT (strftime('%Y-%m-%dT%H:%M:%fZ','now')), status TEXT NOT NULL DEFAULT 'new');
+CREATE INDEX IF NOT EXISTS idx_shipsite_contact_messages_created_at ON shipsite_contact_messages(created_at DESC);

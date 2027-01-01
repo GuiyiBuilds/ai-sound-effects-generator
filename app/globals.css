@@ -1,0 +1,72 @@
+@import "tailwindcss";
+@import "./frame-theme.css";
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 700;
+  src: url(/fonts/barlow-condensed-latin-700-normal.woff2) format(woff2);
+  unicode-range: U+0, U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-304, U+308-309, U+323, U+1EA0-1EA1, U+1EA4-1EAD, U+1EB8-1EB9, U+1EBE-1EC7, U+1ECC-1ECD, U+1ED0-1ED9, U+2010, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2212, U+2215;
+}@font-face {
+  font-family: 'DM Sans';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(/fonts/dm-sans-latin-400-normal.woff2) format(woff2);
+  unicode-range: U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215;
+}@font-face {
+  font-family: 'DM Sans';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 700;
+  src: url(/fonts/dm-sans-latin-700-normal.woff2) format(woff2);
+  unicode-range: U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215;
+}
+/* This site's stylesheet. It is the site's own file: its engineer writes the
+   look here (the :root colour, font, radius and motion values, the base
+   styles, anything else). The geometry is the platform's: app/frame.css
+   (imported first, by app/layout.tsx and components/Layout.tsx) sets the
+   page's lines, the spacing and type scale and the control sizes, and the
+   line above adds its names beside Tailwind's own (p-group, gap-related,
+   text-2, max-w-content; app/frame-theme.css lists them). The block below names Tailwind colour and
+   radius utilities after the site's CSS variables (bg-accent → var(--accent),
+   rounded-control → var(--radius-control), …); a variable the site does not
+   define paints nothing. Rename, extend or delete it as the design needs. */
+@theme inline {
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-surface-alt: var(--surface-alt);
+  --color-foreground: var(--text);
+  --color-muted: var(--text-muted);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-accent-ink: var(--accent-ink);
+  --color-on-accent: var(--on-accent);
+  --color-accent-soft: var(--accent-soft);
+  --color-accent-line: var(--accent-line);
+  --color-secondary: var(--secondary);
+  --color-secondary-ink: var(--secondary-ink);
+  --color-secondary-soft: var(--secondary-soft);
+  --color-secondary-line: var(--secondary-line);
+  --color-ok: var(--ok);
+  --color-warn: var(--warn);
+  --color-bad: var(--bad);
+  --color-ok-ink: var(--ok-ink);
+  --color-warn-ink: var(--warn-ink);
+  --color-bad-ink: var(--bad-ink);
+  --color-ok-soft: var(--ok-soft);
+  --color-warn-soft: var(--warn-soft);
+  --color-bad-soft: var(--bad-soft);
+  --color-ok-line: var(--ok-line);
+  --color-warn-line: var(--warn-line);
+  --color-bad-line: var(--bad-line);
+
+  --radius-panel: var(--radius);
+  --radius-control: var(--radius-control);
+}
+
+:root{--background:#afd9ff;--surface:#fff;--surface-alt:#e4f2ff;--text:#071c35;--accent:#0054cf;--on-accent:white;--line:#536c87;--radius:12px}body,.ss-header{background:#afd9ff;color:#071c35;font-family:'DM Sans',sans-serif}h1,h2{font-family:'Barlow Condensed',sans-serif;letter-spacing:-.02em}a{color:inherit}.ss-tool{background:white;border-radius:24px}.ss-primary{background:#0054cf;color:white;border-radius:12px}textarea,select,input{background:#e4f2ff;border:1px solid #536c87;border-radius:12px;padding:var(--space-s);font:inherit;color:inherit}button{cursor:pointer;background:transparent;border:none;color:inherit;text-decoration:underline;font:inherit}button:hover,a:hover,select:hover,input:hover,textarea:hover{filter:brightness(.88);color:#003981}.ss-primary:hover{color:white}button:active{transform:scale(.98)}:focus-visible{outline:3px solid #071c35;outline-offset:3px}:disabled{opacity:.6}.ss-primary{text-decoration:none;font-weight:700}.wait,.player,.pause,[data-state=working] .start,[data-state=result-playing] .play{display:none}[data-state=working] .wait,[data-state=result-playing] .pause{display:block}[data-state^=result] .player{display:flex;animation:in .18s ease-out}@keyframes in{from{opacity:0;transform:translateY(5px)}}@media(prefers-reduced-motion:reduce){.player{animation:none!important}}progress{accent-color:#0054cf}.selected{background:#e4f2ff;font-weight:bold}svg{vertical-align:middle}
+.soundBrand{display:flex;align-items:center;gap:8px;font-weight:700;text-decoration:none}.soundBrand img{width:38px;height:38px}.soundSkip:not(:focus){position:absolute;clip-path:inset(100%)}.soundMenu{display:none}.ss-header nav a,.ss-footer a:not(.soundBrand){display:flex;align-items:center;min-height:44px}.ss-header [aria-current]{font-weight:bold;text-decoration:underline;text-underline-offset:6px}.ss-footer{background:#e4f2ff;color:#071c35}.ss-footer-small{padding-block:24px}.ss-header-row{justify-content:space-between}
+@media(max-width:760px){.soundWide{display:none!important}.soundMenu{display:block;position:relative}.soundMenu summary{cursor:pointer;padding:11px 0}.soundMenu nav{position:absolute;z-index:10;right:0;padding:14px 28px;background:white;border-radius:12px}.soundBrand{font-size:14px;line-height:1.2}.soundBrand img{width:28px;height:28px}}
+.take{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:12px 0;border-bottom:1px solid #aaa;font-size:14px}.take button{min-height:44px;border:1px solid currentColor;padding:6px 10px;border-radius:8px;cursor:pointer}.soundWave{flex:1 1 140px;position:relative;height:48px}.soundWave svg,.soundWave input{position:absolute;inset:0;width:100%;height:100%}.soundWave input{opacity:0;cursor:pointer}.soundWave:focus-within{outline:2px solid currentColor}
+.words{border-top:1px solid #071c353b}.words p{max-width:72ch;line-height:1.65}.words article{margin-block:1.4rem}.words h3{margin-bottom:.55rem}.words table{width:100%;border-collapse:collapse;background:white}.words td,.words th,.words caption{padding:1rem;text-align:left;border-bottom:1px solid #bfd1e7}.words th{background:#071c35;color:white}.support{display:grid;gap:3rem;align-items:start}.support form,.pagePricing .ss-plan{background:white;padding:clamp(18px,3vw,38px);border-radius:20px}.support .ss-lines{width:100%}.pagePricing .ss-plan:first-child{border-top:6px solid var(--accent)}.pageAbout #method{background:#e4f2ff;border-radius:24px;padding:4vw}.pagePrivacy,.pageTerms,.pageCookies{background:#f1f8ff;padding-bottom:3rem}.pageTerms .words,.pagePrivacy .words,.pageCookies .words{max-width:800px;padding-block:26px}.ss-cluster a{display:inline-flex;align-items:center;min-height:44px}@media(min-width:900px){.support{grid-template-columns:1.15fr 1fr}.pageAbout .words{display:grid;grid-template-columns:2fr 3fr;gap:24px}.pageAbout .words>*:not(h2){grid-column:2}}
