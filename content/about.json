@@ -1,0 +1,42 @@
+{
+  "title": "About AI Sound Effects Generator",
+  "description": "How creators compare short effects, where each take is made and who runs the site.",
+  "h1": "About AI Sound Effects Generator",
+  "heroText": "AI Sound Effects Generator helps editors and game makers hear whether a short effect or ambient audio like rain will distract from dialogue when it repeats.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "method",
+      "title": "From scene to sound",
+      "body": "The [sound effects generator](/) turns an English scene description or an edited preset into alternative takes on your device. Your browser needs enough free memory to generate and play the audio."
+    },
+    {
+      "id": "scope",
+      "title": "Where editing begins",
+      "body": "You can jump along a waveform to hear a particular moment, but the tool doesn’t mix the effect with a voice track. Use your editor to set its level against the dialogue."
+    },
+    {
+      "id": "owner",
+      "title": "Who runs it",
+      "body": "This is an independent site run by its owner. [Contact the owner](/contact/) if a preset consistently misses the sound you describe."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "AI Sound Effects Generator",
+        "item": "https://site.example/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "About",
+        "item": "https://site.example/about/"
+      }
+    ]
+  }
+}

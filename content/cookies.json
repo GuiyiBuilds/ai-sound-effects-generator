@@ -1,0 +1,42 @@
+{
+  "title": "Cookies and Browser Storage | AI Sound Effects Generator",
+  "description": "Manage site data and protect saved takes before clearing browser storage.",
+  "h1": "Cookies and browser storage",
+  "heroText": "Cookies are small records a browser can send back to a site. Browsers also have local storage for larger items like saved sounds.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "inspect",
+      "title": "Check this site’s data",
+      "body": "Open your browser’s privacy settings and look for cookies and site data. Search for this site’s address to review its stored data separately from other sites."
+    },
+    {
+      "id": "clear",
+      "title": "Before clearing storage",
+      "body": "Download any takes you want to keep from the [sound effects generator](/) and check that the files play outside the browser. Removing site data can erase locally saved takes."
+    },
+    {
+      "id": "messages",
+      "title": "Contact form records",
+      "body": "Clearing cookies doesn’t withdraw a message you’ve already sent. The [privacy policy](/privacy/) explains how to request deletion."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "AI Sound Effects Generator",
+        "item": "https://site.example/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Cookies",
+        "item": "https://site.example/cookies/"
+      }
+    ]
+  }
+}

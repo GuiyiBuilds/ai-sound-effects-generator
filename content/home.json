@@ -1,0 +1,241 @@
+{
+  "title": "AI Sound Effects Generator – Make and Test Short Loops",
+  "description": "Describe a scene, set the duration and hear your loop three times. Download a WAV or MP3 preview. Free daily noncommercial use in your browser.",
+  "h1": "AI Sound Effects Generator",
+  "heroText": "Can I hear the loop before downloading? AI Sound Effects Generator lets video and podcast editors test a repeating sound in their browser. Generation runs on your device, with free noncommercial previews and no account required.",
+  "ctas": [
+    {
+      "label": "Generate",
+      "href": "/#generator",
+      "primary": true
+    },
+    {
+      "label": "Try a scene",
+      "href": "/#examples",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "generator",
+      "title": "Make four takes",
+      "body": "Write an English text prompt or edit a preset. Choose a duration of 1–30 whole seconds and generate four variations to compare.",
+      "items": [
+        {
+          "title": "Daily allowance",
+          "body": "You get three successful batches per local day. Failed attempts don’t count. At the limit, you can still replay and download existing takes while you wait for local midnight."
+        },
+        {
+          "title": "First listen",
+          "body": "Takes arrive one at a time. While the next one is forming, listen to the first and write down the detail you most want to keep in the final cut."
+        }
+      ]
+    },
+    {
+      "id": "examples",
+      "title": "Match the picture",
+      "body": "Start with the gap between two lines of narration. Give AI Sound Effects Generator the sound someone standing in the scene would hear, even if the source is outside the frame.",
+      "steps": [
+        {
+          "title": "Mark the silence",
+          "body": "Imagine a narrator finishing a sentence at 00:12 and starting again at 00:15. The picture holds on a cabin window. Subtract the first time from the second to get three seconds. Listen to the original track across the cut before deciding what belongs there. If you can already hear a stove inside the cabin, leave it out of the description so you can judge the rain on its own."
+        },
+        {
+          "title": "Try the roof",
+          "body": "Keep the editable starting line, “Soft rain on a tin roof, no thunder”, with three seconds and looping on. Generate and listen for the hollow tick of drops on sheet metal. Try to pick out the roof with your eyes closed. Set aside any take with a low roll that suggests a storm coming closer. The words “no thunder” describe a preference, so check what actually came through."
+        },
+        {
+          "title": "Change the surface",
+          "body": "For a shot looking down from the porch, replace “tin roof” with “wooden steps”. Keep the intensity the same while you compare the material. Would you expect separate taps on the boards or a wash of water running down them? If the picture shows water pouring off the gutters, try “Heavy rain splashing on a wooden porch”. Now judge the weight of the splashes against the size of the puddles."
+        },
+        {
+          "title": "Move the listener indoors",
+          "body": "For a conversation recorded at a desk, try “Quiet room with distant air conditioning”. This is room tone, the background you hear when nobody speaks. Play the breath before a removed sentence and notice how high the fan sounds. Aim for a similar pitch in the gap. If you can tell exactly when the speaker leaves the room even though the picture stays still, try describing a fan behind a closed door."
+        },
+        {
+          "title": "Give the door an ending",
+          "body": "For a story in which someone quietly slips away, use “Wooden door creaks shut once”. Allow two seconds for the hinge to move and the latch to settle. Decide which sound tells the listener the character has left. If the last word of the story is supposed to hang in the air, try “Slow wooden hinge squeak, soft stop” instead of asking for a firm slam."
+        },
+        {
+          "title": "Follow a game character",
+          "body": "Try “Wind through a stone tunnel” for a passage that the player can explore at their own pace. Picture the character standing still halfway through. A gust that seems to rush past the ear can suggest movement even when the player has stopped. Try “Low steady draft deep inside a stone passage” if the sound should stay in one place. Reserve a rising whistle for the moment the exit comes into view."
+        },
+        {
+          "title": "Count the contacts",
+          "body": "For a jump cut, try “Two boots landing in gravel”. Watch the heels touch down. If both feet land together, describe “One heavy landing, loose gravel scattering” to distinguish the impact from a walking rhythm. For a much smaller action, try “Short mechanical switch click” over a panel lighting up. Listen for a second tick that might make the audience think the switch went off again."
+        }
+      ]
+    },
+    {
+      "id": "loop-test",
+      "title": "Listen across the join",
+      "body": "In loop playback, AI Sound Effects Generator plays the same take three times. That gives you two chances to catch a change where the end meets the beginning.",
+      "steps": [
+        {
+          "title": "Listen without watching",
+          "body": "Start the roof scene from the beginning and turn away from the waveform. Tap a finger whenever you think the recording started over. On this nine-second preview, the joins fall at three and six seconds. A tap near both marks is a reason to listen more closely. A loud drop that catches your attention halfway through the first pass deserves a different test."
+        },
+        {
+          "title": "Find the distracting detail",
+          "body": "Drag along the waveform to hear the moments leading up to the drop. If it arrives a second into the sound, listen again around seconds four and seven during uninterrupted playback. A big splash at those points can turn ambient audio into a regular beat. Even with a quiet join, that rhythm may distract from a speaker who pauses at irregular intervals. Favor a less distinctive pattern for a long hold."
+        },
+        {
+          "title": "Check the background level",
+          "body": "Follow the quieter hiss underneath the drops as the playhead crosses each boundary. Does it swell and then suddenly retreat? A crossfade blends a little of the ending into the beginning. Here the blend uses 50 milliseconds of extra audio beyond the end of the take. It can soften an abrupt edge, but a storm that builds throughout the shot can still sound as though it keeps moving away."
+        },
+        {
+          "title": "Compare at listening volume",
+          "body": "Pause and move to the next candidate. Set a comfortable listening level and try to match the apparent loudness of the rain before choosing between them. A brighter roof may sound more detailed when heard alone. Read the first sentence of your narration aloud over it and notice whether you have to raise your voice to make the softer words clear. Keep the version that lets you speak naturally."
+        },
+        {
+          "title": "Protect a sharp beginning",
+          "body": "For a single action, choose one pass with looping off before generating. This preserves the beginning of the hit without blending in the tail. For the boots, listen from silence through the first crunch, then wait for the last loose stones to settle. If the impact sounds right but the gravel cuts off in motion, allow another second for it to die away. A good ending here should feel final even without another sound following it."
+        }
+      ]
+    },
+    {
+      "id": "export",
+      "title": "Check the downloaded take",
+      "body": "AI Sound Effects Generator exports one take, so the roof example should give you a three-second file. Keep the [preview terms](/terms/) with your project notes.",
+      "steps": [
+        {
+          "title": "Choose a working file",
+          "body": "Use WAV when you want to inspect the exact length or cut the effect against a picture. It stores the audio as 16-bit linear samples. Choose MP3 for a compact listening copy, for example when you want to hear the rough cut on a different device. Both start from the selected audio. Give the files a common name such as cabin-roof-B so you know which performance you are comparing."
+        },
+        {
+          "title": "Read the original properties",
+          "body": "Open the downloaded WAV in an audio editor before importing it into a project that might convert it. Look for the sample rate, the number of audio frames stored per second. At 44,100 Hz, the calculation for the roof is 3 × 44,100 = 132,300 audio frames. Select the entire recording and compare the selection length in frames with that number. Count a moment across all channels as one frame."
+        },
+        {
+          "title": "Check a different length",
+          "body": "For the two-second door example the target changes to 88,200 frames. If you see a duration in minutes and seconds rounded to the nearest second, switch the editor’s time display to samples for a closer reading. Use the uncompressed original for this check. If a player gives a slightly different reading for the compressed copy, listen to its first and last sounds before deciding that part of the action is missing."
+        },
+        {
+          "title": "Put the file under picture",
+          "body": "Place the start of the clip at the first frame of the cabin shot in your draft. Leave the playback speed unchanged. Check where the far edge lands relative to the next spoken line. Then play from a few words before the pause through the next sentence. If the roof disappears too early, inspect the fade at the end of the clip in your editor before changing the source. For a longer shot, line up two copies edge to edge and listen in the actual project. See [how we check files](/about/) for the testing method."
+        }
+      ]
+    },
+    {
+      "id": "troubleshooting",
+      "title": "Find where playback stopped",
+      "body": "Note the last thing that worked in AI Sound Effects Generator. A browser still loading files needs a different fix from a finished take that plays silently.",
+      "steps": [
+        {
+          "title": "Check the download stage",
+          "body": "If the initial download stops advancing, check that a fresh page opens on the same connection. A browser that can show a previously opened page may still have trouble fetching new files. Keep a copy of your wording before refreshing. If progress resumes, let the download finish. Once the status changes to generation, a lack of further download activity is normal and restarting the transfer won’t help."
+        },
+        {
+          "title": "Make room for generation",
+          "body": "If the tab closes or reports a memory problem while making sound, close other demanding tabs and apps, then retry with a short scene. On a phone, keep the page in view during the attempt. If the problem persists, try a recent desktop browser. As [Google’s guide to running AI in browsers](https://ai.google.dev/edge/litert/web) explains, browsers can use different processors for this work (read January 1, 2027). A successful run on one device doesn’t establish compatibility with another."
+        },
+        {
+          "title": "Follow the playhead",
+          "body": "If a waveform appears but you hear nothing, watch whether the time advances. With a moving playhead, check the tab’s mute setting and the output device. Disconnect wireless headphones if audio might be going to another room. Play a familiar recording at a safe volume in the same browser. If that works, compare another take before turning up the volume on a very quiet one."
+        },
+        {
+          "title": "Separate storage from playback",
+          "body": "If you can hear a result but saving it fails, download a copy while the tab is still open. Reopen that copy from the downloads folder before making space. Avoid clearing the browser’s site data as a first fix because it can remove work you wanted to keep. If the file itself is missing, check the browser’s download history for a blocked or interrupted transfer."
+        },
+        {
+          "title": "Report a repeatable fault",
+          "body": "Try to describe the smallest action that brings the problem back. For example, does playback stop only after you seek near the end, or does it also stop when you listen from the beginning? Send the device, browser version, chosen length and exact error through the [support form](/contact/). Include the point where the timer stopped and whether the file played outside the browser. Leave private footage and unpublished dialogue out of the message."
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "title": "Before your next draft",
+      "body": "Will the same wording give me the same sound again? Each new take starts with a different random value, so even an unchanged scene can produce a different pattern of drops or a different length of creak."
+    },
+    {
+      "id": "return",
+      "title": "Try your own scene",
+      "body": "[Generate a sound](/#generator)"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Can I change the wording while I wait?",
+      "answer": "Yes. AI Sound Effects Generator keeps the submitted settings for the batch already in progress. You can work on a different description while it finishes. Check the original sentence beside a result if you’ve been drafting several alternatives."
+    },
+    {
+      "question": "How do I keep a favorite for tomorrow?",
+      "answer": "Choose Save on this device before ending the session. You can search saved takes by description, listen again and reuse the settings. Open the same browser profile to find them. See [local data and deletion](/privacy/) for details."
+    },
+    {
+      "question": "Can I send someone the recipe without the sound?",
+      "answer": "Copy the text recipe to pass along the description, seconds and loop choice with a link to the homepage. The link itself doesn’t contain your sentence. Read the accompanying text before sharing it if your scene includes private names."
+    },
+    {
+      "question": "Can I buy rights for a client project?",
+      "answer": "No. The proposed credits on the [commercial use comparison](/pricing/) are for display only. There’s no purchase or commercial license available. If your client needs a cleared sound for delivery, arrange a separately licensed effect before handing over the edit."
+    },
+    {
+      "question": "Can I upload a video for automatic timing?",
+      "answer": "No. Keep the video in your editing project. For an action that falls between whole seconds, use a slightly longer effect and trim the spare room there. Align the audible impact with the contact frame rather than assuming it starts at the file edge."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "AI Sound Effects Generator",
+        "url": "https://site.example/",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "Web browser",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can I change the wording while I wait?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. AI Sound Effects Generator keeps the submitted settings for the batch already in progress. You can work on a different description while it finishes. Check the original sentence beside a result if you’ve been drafting several alternatives."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I keep a favorite for tomorrow?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Choose Save on this device before ending the session. You can search saved takes by description, listen again and reuse the settings. Open the same browser profile to find them. See local data and deletion for details."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I send someone the recipe without the sound?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Copy the text recipe to pass along the description, seconds and loop choice with a link to the homepage. The link itself doesn’t contain your sentence. Read the accompanying text before sharing it if your scene includes private names."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I buy rights for a client project?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The proposed credits on the commercial use comparison are for display only. There’s no purchase or commercial license available. If your client needs a cleared sound for delivery, arrange a separately licensed effect before handing over the edit."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I upload a video for automatic timing?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Keep the video in your editing project. For an action that falls between whole seconds, use a slightly longer effect and trim the spare room there. Align the audible impact with the contact frame rather than assuming it starts at the file edge."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

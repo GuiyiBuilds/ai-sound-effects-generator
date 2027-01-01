@@ -1,0 +1,42 @@
+{
+  "title": "Terms of Use | AI Sound Effects Generator",
+  "description": "Read the conditions for noncommercial previews, lawful scene descriptions and publication of generated effects.",
+  "h1": "Terms of use",
+  "heroText": "Free takes are for noncommercial previews. Downloading a file or converting it to another format doesn’t grant commercial rights.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "release",
+      "title": "Before a paid release",
+      "body": "For a monetized video, paid game or client project, check [commercial credit availability](/pricing/). If you don’t have permission for that use, replace the preview before delivery."
+    },
+    {
+      "id": "rights",
+      "title": "Your responsibilities",
+      "body": "Use only descriptions you have the right to provide, and don’t use generated sounds to deceive people or violate anyone’s rights. Review each take before sharing it; similar descriptions may produce similar effects."
+    },
+    {
+      "id": "questions",
+      "title": "Questions about an effect",
+      "body": "If you believe a sound infringes your rights, [contact the owner](/contact/) with a description of the effect and the work it resembles."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "AI Sound Effects Generator",
+        "item": "https://site.example/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Terms",
+        "item": "https://site.example/terms/"
+      }
+    ]
+  }
+}
