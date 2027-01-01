@@ -6,480 +6,281 @@
   "language": "en",
   "locales": [],
   "routes": [
-  {
-    "path": "/",
-    "contentKey": "home",
-    "title": "AI Sound Effects Generator – Make and Test Short Loops",
-    "description": "Describe a scene, set the duration and hear your loop three times. Download a WAV or MP3 preview. Free daily noncommercial use in your browser.",
-    "index": true,
-    "canonical": "/",
-    "navLabel": "Generator",
-    "role": "home",
-    "routeArchetype": "home_tool",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/",
-    "coverageMode": "direct_screen",
-    "representativeScreenId": null,
-    "designIrHash": "baba9bf58792e5b007b0de1b57aba07653ea85851039bf69fe313fcde3f875d3",
-    "requiredStates": [
-      "empty",
-      "selected_or_uploaded",
-      "processing",
-      "success",
-      "validation_error",
-      "runtime_error",
-      "reset"
-    ],
-    "requiredActions": [
-      "select_or_upload",
-      "preview_source",
-      "start_or_confirm_processing",
-      "preview_result",
-      "download",
-      "replace_or_reset"
-    ],
-    "copyContractRef": "copy:dacda13ce530c10f2bd7b5a01e0474a9e91dba728afb6cb8b57b2bb3f99a50dc",
-    "verdict": "not_applicable",
-    "lastModified": "2027-01-01"
-  },
-  {
-    "path": "/pricing/",
-    "contentKey": "pricing",
-    "title": "AI Sound Effects Generator Pricing – Previews and Credits",
-    "description": "Compare AI Sound Effects Generator pricing for free previews and commercial credits. Check what you can use in a draft before publishing.",
-    "index": true,
-    "canonical": "/pricing/",
-    "navLabel": "Pricing",
-    "role": "pricing",
-    "routeArchetype": "pricing",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/pricing/",
-    "coverageMode": "direct_screen",
-    "representativeScreenId": null,
-    "designIrHash": "70c2f38a96f01cdc559e49636f5e6cf272ade149d47be7c40f19aa0646b03ee5",
-    "requiredStates": [
-      "plans_ready",
-      "checkout_unavailable_or_removed"
-    ],
-    "requiredActions": [
-      "inspect_plan_limits",
-      "select_plan_or_contact"
-    ],
-    "copyContractRef": "copy:8ac408c818d32fff0fd6c520b216c9f5ef6a156fbf1550c642316c9d3ce20e99",
-    "verdict": "not_applicable",
-    "lastModified": "2027-01-01"
-  },
-  {
-    "path": "/about/",
-    "contentKey": "about",
-    "title": "About AI Sound Effects Generator",
-    "description": "How creators compare short effects, where each take is made and who runs the site.",
-    "index": false,
-    "canonical": "/about/",
-    "navLabel": "About",
-    "role": "about",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/about/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "4da6806b5fa7ad364bf18f512013a069060c02d70fe943153433f499c40fea45",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:7e9736c1a0b5fd440782d08a1d80722ca7d16796e8afca35e7c0b36222719fe2",
-    "verdict": "not_applicable",
-    "lastModified": "2027-01-01"
-  },
-  {
-    "path": "/contact/",
-    "contentKey": "contact",
-    "title": "Contact Support | AI Sound Effects Generator",
-    "description": "Report a playback problem, suggest a sound, ask about commercial credits or request deletion of a support message.",
-    "index": false,
-    "canonical": "/contact/",
-    "navLabel": "Contact",
-    "role": "contact",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/contact/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "bbec002c6d61898f93350852b0b25c9af97f515d364db7a411a45a8642cdddb2",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:15f31ca153ee9f43572f0617ee49c1560d883d7f3e7cc0c28886a2e7b3810eed",
-    "verdict": "not_applicable",
-    "lastModified": "2027-01-01"
-  },
-  {
-    "path": "/privacy/",
-    "contentKey": "privacy",
-    "title": "Privacy Policy | AI Sound Effects Generator",
-    "description": "Find out where sound generation happens, what the contact form sends and how to request removal of a message.",
-    "index": false,
-    "canonical": "/privacy/",
-    "navLabel": "Privacy",
-    "role": "legal",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/privacy/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "54967e3ad9997286b92ac66b71595d841664614818b011071ce133da29e436d3",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:05e61b430e19cc5f9eec6e5258d6e02c21aea996d958f58306b69e9974c78911",
-    "verdict": "not_applicable",
-    "lastModified": "2027-01-01"
-  },
-  {
-    "path": "/terms/",
-    "contentKey": "terms",
-    "title": "Terms of Use | AI Sound Effects Generator",
-    "description": "Read the conditions for noncommercial previews, lawful scene descriptions and publication of generated effects.",
-    "index": false,
-    "canonical": "/terms/",
-    "navLabel": "Terms",
-    "role": "legal",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/terms/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "92456fe72bf57554c3696e27e7511464f2a59cf4b24899b90e8dce8a6ce37e54",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:bc924901aa3352477626b943816d5baacdce46fc417237f8eceae18793b2d34e",
-    "verdict": "not_applicable",
-    "lastModified": "2027-01-01"
-  },
-  {
-    "path": "/cookies/",
-    "contentKey": "cookies",
-    "title": "Cookies and Browser Storage | AI Sound Effects Generator",
-    "description": "Manage site data and protect saved takes before clearing browser storage.",
-    "index": false,
-    "canonical": "/cookies/",
-    "navLabel": "Cookies and Browser Storage | AI Sound Effects Generator",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/cookies/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "8bd868eabc7084aeac72fb4a9f2ca750dbf8a925d844777497e8ca44f1245aaa",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:017a29a0b69bb3caa07c49f2ee2a6fc4313d7a85cb347e4d3a1b627fa490ed58",
-    "verdict": "not_applicable",
-    "lastModified": "2027-01-01"
-  }
-],
+    {
+      "path": "/",
+      "contentKey": "home",
+      "title": "AI Sound Effects Generator – Make and Test Short Loops",
+      "description": "Describe a scene, set the duration and hear your loop three times. Download a WAV or MP3 preview. Free daily noncommercial use in your browser.",
+      "index": true,
+      "canonical": "/",
+      "navLabel": "Generator",
+      "role": "home",
+      "routeArchetype": "home_tool",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "baba9bf58792e5b007b0de1b57aba07653ea85851039bf69fe313fcde3f875d3",
+      "requiredStates": [
+        "empty",
+        "selected_or_uploaded",
+        "processing",
+        "success",
+        "validation_error",
+        "runtime_error",
+        "reset"
+      ],
+      "requiredActions": [
+        "select_or_upload",
+        "preview_source",
+        "start_or_confirm_processing",
+        "preview_result",
+        "download",
+        "replace_or_reset"
+      ],
+      "copyContractRef": "copy:dacda13ce530c10f2bd7b5a01e0474a9e91dba728afb6cb8b57b2bb3f99a50dc",
+      "verdict": "not_applicable",
+      "lastModified": "2027-01-01"
+    },
+    {
+      "path": "/pricing/",
+      "contentKey": "pricing",
+      "title": "AI Sound Effects Generator Pricing – Previews and Credits",
+      "description": "Compare AI Sound Effects Generator pricing for free previews and commercial credits. Check what you can use in a draft before publishing.",
+      "index": true,
+      "canonical": "/pricing/",
+      "navLabel": "Pricing",
+      "role": "pricing",
+      "routeArchetype": "pricing",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/pricing/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "70c2f38a96f01cdc559e49636f5e6cf272ade149d47be7c40f19aa0646b03ee5",
+      "requiredStates": [
+        "plans_ready",
+        "checkout_unavailable_or_removed"
+      ],
+      "requiredActions": [
+        "inspect_plan_limits",
+        "select_plan_or_contact"
+      ],
+      "copyContractRef": "copy:8ac408c818d32fff0fd6c520b216c9f5ef6a156fbf1550c642316c9d3ce20e99",
+      "verdict": "not_applicable",
+      "lastModified": "2027-01-01"
+    },
+    {
+      "path": "/about/",
+      "contentKey": "about",
+      "title": "About AI Sound Effects Generator",
+      "description": "How creators compare short effects, where each take is made and who runs the site.",
+      "index": false,
+      "canonical": "/about/",
+      "navLabel": "About",
+      "role": "about",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/about/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "4da6806b5fa7ad364bf18f512013a069060c02d70fe943153433f499c40fea45",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:7e9736c1a0b5fd440782d08a1d80722ca7d16796e8afca35e7c0b36222719fe2",
+      "verdict": "not_applicable",
+      "lastModified": "2027-01-01"
+    },
+    {
+      "path": "/contact/",
+      "contentKey": "contact",
+      "title": "Contact Support | AI Sound Effects Generator",
+      "description": "Report a playback problem, suggest a sound, ask about commercial credits or request deletion of a support message.",
+      "index": false,
+      "canonical": "/contact/",
+      "navLabel": "Contact",
+      "role": "contact",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/contact/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "bbec002c6d61898f93350852b0b25c9af97f515d364db7a411a45a8642cdddb2",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:15f31ca153ee9f43572f0617ee49c1560d883d7f3e7cc0c28886a2e7b3810eed",
+      "verdict": "not_applicable",
+      "lastModified": "2027-01-01"
+    },
+    {
+      "path": "/privacy/",
+      "contentKey": "privacy",
+      "title": "Privacy Policy | AI Sound Effects Generator",
+      "description": "Find out where sound generation happens, what the contact form sends and how to request removal of a message.",
+      "index": false,
+      "canonical": "/privacy/",
+      "navLabel": "Privacy",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/privacy/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "54967e3ad9997286b92ac66b71595d841664614818b011071ce133da29e436d3",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:05e61b430e19cc5f9eec6e5258d6e02c21aea996d958f58306b69e9974c78911",
+      "verdict": "not_applicable",
+      "lastModified": "2027-01-01"
+    },
+    {
+      "path": "/terms/",
+      "contentKey": "terms",
+      "title": "Terms of Use | AI Sound Effects Generator",
+      "description": "Read the conditions for noncommercial previews, lawful scene descriptions and publication of generated effects.",
+      "index": false,
+      "canonical": "/terms/",
+      "navLabel": "Terms",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/terms/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "92456fe72bf57554c3696e27e7511464f2a59cf4b24899b90e8dce8a6ce37e54",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:bc924901aa3352477626b943816d5baacdce46fc417237f8eceae18793b2d34e",
+      "verdict": "not_applicable",
+      "lastModified": "2027-01-01"
+    },
+    {
+      "path": "/cookies/",
+      "contentKey": "cookies",
+      "title": "Cookies and Browser Storage | AI Sound Effects Generator",
+      "description": "Manage site data and protect saved takes before clearing browser storage.",
+      "index": false,
+      "canonical": "/cookies/",
+      "navLabel": "Cookies and Browser Storage | AI Sound Effects Generator",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/cookies/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "8bd868eabc7084aeac72fb4a9f2ca750dbf8a925d844777497e8ca44f1245aaa",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:017a29a0b69bb3caa07c49f2ee2a6fc4313d7a85cb347e4d3a1b627fa490ed58",
+      "verdict": "not_applicable",
+      "lastModified": "2027-01-01"
+    }
+  ],
   "nav": [
-  {
-    "label": "Generator",
-    "href": "/"
-  },
-  {
-    "label": "Pricing",
-    "href": "/pricing/"
-  }
-],
+    {
+      "label": "Generator",
+      "href": "/"
+    },
+    {
+      "label": "Pricing",
+      "href": "/pricing/"
+    }
+  ],
   "navGroups": [],
   "navMore": [],
   "design": {
-  "background": "#afd9ff",
-  "surface": "#ffffff",
-  "text": "#071c35",
-  "accent": "#0054cf",
-  "font": "system-ui, sans-serif"
-},
-  "visual": {
-  "navigationModel": "",
-  "buttonGeometry": "",
-  "dataDisplay": "",
-  "sectionSequence": [],
-  "density": "comfortable",
-  "motion": "subtle",
-  "motionMotifs": [],
-  "typeScale": 1.28,
-  "headingWeight": 700,
-  "headingCase": "none",
-  "contentMeasure": 80,
-  "maxWidth": 1200,
-  "colors": {
     "background": "#afd9ff",
     "surface": "#ffffff",
     "text": "#071c35",
     "accent": "#0054cf",
-    "secondary": "#e4f2ff",
-    "gradient": {
-      "angle": 195,
-      "from": "#9ac9f9",
-      "to": "#7bb1f1"
+    "font": "system-ui, sans-serif"
+  },
+  "visual": {
+    "navigationModel": "",
+    "buttonGeometry": "",
+    "dataDisplay": "",
+    "sectionSequence": [],
+    "density": "comfortable",
+    "motion": "subtle",
+    "motionMotifs": [],
+    "typeScale": 1.28,
+    "headingWeight": 700,
+    "headingCase": "none",
+    "contentMeasure": 80,
+    "maxWidth": 1200,
+    "colors": {
+      "background": "#afd9ff",
+      "surface": "#ffffff",
+      "text": "#071c35",
+      "accent": "#0054cf",
+      "secondary": "#e4f2ff",
+      "gradient": {
+        "angle": 195,
+        "from": "#9ac9f9",
+        "to": "#7bb1f1"
+      },
+      "font": "'DM Sans', sans-serif",
+      "headingFont": "'Barlow Condensed', sans-serif"
     },
-    "font": "'DM Sans', sans-serif",
-    "headingFont": "'Barlow Condensed', sans-serif"
-  },
-  "variantDefaults": {
-    "tool": "",
-    "error": ""
-  },
-  "aestheticDirection": "",
-  "customDialect": {
-    "space": {
-      "related": 0.9,
-      "group": 1,
-      "section": 1
+    "variantDefaults": {
+      "tool": "",
+      "error": ""
     },
-    "headingTracking": "-0.02em"
+    "aestheticDirection": "",
+    "customDialect": {
+      "space": {
+        "related": 0.9,
+        "group": 1,
+        "section": 1
+      },
+      "headingTracking": "-0.02em"
+    },
+    "firstScreenBrief": "",
+    "brandVoice": {
+      "headline": "Can I hear the loop before downloading?",
+      "lede": "AI Sound Effects Generator lets video and podcast editors test a repeating sound in their browser."
+    },
+    "signatureObject": "",
+    "subjectInventory": []
   },
-  "firstScreenBrief": "",
-  "brandVoice": {
-    "headline": "Can I hear the loop before downloading?",
-    "lede": "AI Sound Effects Generator lets video and podcast editors test a repeating sound in their browser."
-  },
-  "signatureObject": "",
-  "subjectInventory": []
-},
   "composition": {
-  "root": {
-    "type": "shell",
-    "children": [
-      {
-        "type": "nav"
-      },
-      {
-        "type": "tool",
-        "variant": "三遍同源监听带",
-        "capability": "sound-takes"
-      },
-      {
-        "type": "prose",
-        "source": "generator"
-      },
-      {
-        "type": "group",
-        "children": [
-          {
-            "type": "cards",
-            "source": "examples"
-          },
-          {
-            "type": "steps",
-            "source": "loop-test"
-          },
-          {
-            "type": "prose",
-            "source": "export"
-          }
-        ]
-      },
-      {
-        "type": "prose",
-        "source": "troubleshooting"
-      },
-      {
-        "type": "faq",
-        "source": "faq"
-      },
-      {
-        "type": "actions",
-        "source": "return"
-      },
-      {
-        "type": "footer"
-      }
-    ]
-  }
-},
-  "routeCompositions": {
-  "/pricing/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "cards",
-          "source": "plans"
-        },
-        {
-          "type": "table",
-          "source": "comparison"
-        },
-        {
-          "type": "faq",
-          "source": "faq"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/about/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "steps",
-          "source": "method"
-        },
-        {
-          "type": "prose",
-          "source": "scope"
-        },
-        {
-          "type": "prose",
-          "source": "owner"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/contact/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "prose",
-          "variant": "站内联系表单",
-          "source": "details"
-        },
-        {
-          "type": "prose",
-          "source": "recovery"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/privacy/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "prose",
-          "source": "device"
-        },
-        {
-          "type": "prose",
-          "source": "messages"
-        },
-        {
-          "type": "prose",
-          "source": "requests"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/terms/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "prose",
-          "source": "release"
-        },
-        {
-          "type": "prose",
-          "source": "rights"
-        },
-        {
-          "type": "prose",
-          "source": "questions"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/cookies/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "prose",
-          "source": "inspect"
-        },
-        {
-          "type": "prose",
-          "source": "clear"
-        },
-        {
-          "type": "prose",
-          "source": "messages"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/": {
     "root": {
       "type": "shell",
       "children": [
@@ -529,174 +330,390 @@
         }
       ]
     }
-  }
-},
+  },
+  "routeCompositions": {
+    "/pricing/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "cards",
+            "source": "plans"
+          },
+          {
+            "type": "table",
+            "source": "comparison"
+          },
+          {
+            "type": "faq",
+            "source": "faq"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/about/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "steps",
+            "source": "method"
+          },
+          {
+            "type": "prose",
+            "source": "scope"
+          },
+          {
+            "type": "prose",
+            "source": "owner"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/contact/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "prose",
+            "variant": "站内联系表单",
+            "source": "details"
+          },
+          {
+            "type": "prose",
+            "source": "recovery"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/privacy/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "prose",
+            "source": "device"
+          },
+          {
+            "type": "prose",
+            "source": "messages"
+          },
+          {
+            "type": "prose",
+            "source": "requests"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/terms/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "prose",
+            "source": "release"
+          },
+          {
+            "type": "prose",
+            "source": "rights"
+          },
+          {
+            "type": "prose",
+            "source": "questions"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/cookies/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "prose",
+            "source": "inspect"
+          },
+          {
+            "type": "prose",
+            "source": "clear"
+          },
+          {
+            "type": "prose",
+            "source": "messages"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "tool",
+            "variant": "三遍同源监听带",
+            "capability": "sound-takes"
+          },
+          {
+            "type": "prose",
+            "source": "generator"
+          },
+          {
+            "type": "group",
+            "children": [
+              {
+                "type": "cards",
+                "source": "examples"
+              },
+              {
+                "type": "steps",
+                "source": "loop-test"
+              },
+              {
+                "type": "prose",
+                "source": "export"
+              }
+            ]
+          },
+          {
+            "type": "prose",
+            "source": "troubleshooting"
+          },
+          {
+            "type": "faq",
+            "source": "faq"
+          },
+          {
+            "type": "actions",
+            "source": "return"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    }
+  },
   "capabilities": [],
   "toolSpecs": [
-  {
-    "id": "sound-takes",
-    "title": "AI Sound Effects Generator",
-    "jtbd": "Generate four distinct sound effects locally from an editable English scene or preset and 1–30 seconds, play each once or crossfade and play three times with seekable waveforms, save locally and download each single take as WAV or MP3.",
-    "inputs": [
-      {
-        "id": "scene",
-        "kind": "text",
-        "label": "Describe your sound",
-        "required": true,
-        "multiline": true
-      },
-      {
-        "id": "duration",
-        "kind": "number",
-        "label": "Duration (seconds)",
-        "required": true
-      },
-      {
-        "id": "loop",
-        "kind": "select",
-        "label": "Loop",
-        "required": true,
-        "options": [
-          {
-            "value": "on",
-            "label": "On"
-          },
-          {
-            "value": "off",
-            "label": "Off"
-          }
-        ]
-      }
-    ],
-    "output": {
-      "label": "Four takes",
-      "description": "Four playable variations with seekable waveforms and single-take WAV and MP3 downloads."
-    },
-    "acceptance": [
-      {
-        "id": "rain",
-        "given": {
-          "scene": "Soft rain on a tin roof, no thunder",
-          "duration": "3",
-          "loop": "on"
+    {
+      "id": "sound-takes",
+      "title": "AI Sound Effects Generator",
+      "jtbd": "Generate four distinct sound effects locally from an editable English scene or preset and 1–30 seconds, play each once or crossfade and play three times with seekable waveforms, save locally and download each single take as WAV or MP3.",
+      "inputs": [
+        {
+          "id": "scene",
+          "kind": "text",
+          "label": "Describe your sound",
+          "required": true,
+          "multiline": true
         },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "Take 4"
+        {
+          "id": "duration",
+          "kind": "number",
+          "label": "Duration (seconds)",
+          "required": true
+        },
+        {
+          "id": "loop",
+          "kind": "select",
+          "label": "Loop",
+          "required": true,
+          "options": [
+            {
+              "value": "on",
+              "label": "On"
+            },
+            {
+              "value": "off",
+              "label": "Off"
+            }
+          ]
+        }
+      ],
+      "output": {
+        "label": "Four takes",
+        "description": "Four playable variations with seekable waveforms and single-take WAV and MP3 downloads."
+      },
+      "acceptance": [
+        {
+          "id": "rain",
+          "given": {
+            "scene": "Soft rain on a tin roof, no thunder",
+            "duration": "3",
+            "loop": "on"
           },
-          {
-            "kind": "contains",
-            "value": "WAV"
-          },
-          {
-            "kind": "contains",
-            "value": "MP3"
-          }
-        ]
-      }
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "Take 4"
+            },
+            {
+              "kind": "contains",
+              "value": "WAV"
+            },
+            {
+              "kind": "contains",
+              "value": "MP3"
+            }
+          ]
+        }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "Generation runs on this device. Saved takes stay in this browser."
+    }
+  ],
+  "runtimeRequirements": {
+    "requiresCapability": true,
+    "requiredCapabilityOperations": [],
+    "toolPromises": [
+      "Generate four distinct sound effects locally from an editable English scene or preset and 1–30 seconds, play each once or crossfade and play three times with seekable waveforms, save locally and download each single take as WAV or MP3."
     ],
-    "execution": "client",
-    "privacy": "in-browser",
-    "privacyNote": "Generation runs on this device. Saved takes stay in this browser."
-  }
-],
-  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":[],"toolPromises":["Generate four distinct sound effects locally from an editable English scene or preset and 1–30 seconds, play each once or crossfade and play three times with seekable waveforms, save locally and download each single take as WAV or MP3."],"requiresAuth":false,"requiresBilling":false},
+    "requiresAuth": false,
+    "requiresBilling": false
+  },
   "publicSalesAllowed": false,
-  "freeFirstLaunch": null,
-  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "runtimePrivacy": {
+    "analytics": "aggregate",
+    "requiresConsent": false
+  },
   "demandSelectionHash": "feea99dfe08ec360afb0c5569a630bab5cea41e0167a0ef9fd1a0a538af8ee21",
   "assetPlan": [
-  {
-    "path": "/images/entities/practice.svg",
-    "subject": "Personal practice edit",
-    "purpose": "",
-    "alt": "Personal practice edit",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "practice",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/client.svg",
-    "subject": "Sponsored episode or client delivery",
-    "purpose": "",
-    "alt": "Sponsored episode or client delivery",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "client",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  }
-],
+    {
+      "path": "/images/entities/practice.svg",
+      "subject": "Personal practice edit",
+      "purpose": "",
+      "alt": "Personal practice edit",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "practice",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/client.svg",
+      "subject": "Sponsored episode or client delivery",
+      "purpose": "",
+      "alt": "Sponsored episode or client delivery",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "client",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    }
+  ],
   "recipeCss": ":root{--background:#afd9ff;--surface:#ffffff;--surface-alt:#e4f2ff;--text:#071c35;--accent:#0054cf;--on-accent:#ffffff;--line:#536c87;--radius:12px}body{background:var(--background);color:var(--text);font-family:'DM Sans',sans-serif}h1,h2,h3,.ss-brand{font-family:'Barlow Condensed',sans-serif;font-weight:700}.ss-tool{background:white;border-radius:24px}button,.ss-secondary{background:#e4f2ff;color:#071c35;border-radius:12px;transition:background-color 150ms,transform 150ms}button:hover,.ss-secondary:hover{background:#afd9ff}button:active,.ss-secondary:active{background:#80bfff;transform:scale(.98)}.ss-primary{background:#0054cf;color:white}.ss-primary:hover:not(:disabled){background:#003c9b}.ss-primary:active:not(:disabled){background:#00235c}button[data-transport][aria-pressed=true]{background:#071c35;color:white}button[data-transport][aria-pressed=true]:hover{outline:3px solid #0054cf}button[data-transport][aria-pressed=true]:active{background:#000c19}button:disabled,input:disabled,select:disabled,textarea:disabled{background:#d5e6f7;color:#374e66;cursor:not-allowed}.ss-primary:disabled{background:#466798;color:white}textarea,input,select{border:2px solid #536c87;border-radius:12px;font:inherit;background:white;color:#071c35}select,progress,input[type=range]{appearance:none;-webkit-appearance:none}select{padding-inline-end:2em}progress,progress::-webkit-progress-bar{background:#e4f2ff;border-radius:12px}progress::-webkit-progress-value{background:#0054cf;border-radius:12px}progress::-moz-progress-bar{background:#0054cf}input[type=range]::-webkit-slider-thumb{appearance:none;background:#0054cf;border-radius:50%;inline-size:1.2em;block-size:1.2em}input[type=range]::-moz-range-thumb{background:#0054cf;border-radius:50%}:is(input,textarea,select):hover{background:#e4f2ff;border-color:#0054cf}:is(input,textarea,select):active{background:#afd9ff}:focus-visible{outline:3px solid #071c35;outline-offset:3px}footer a:focus-visible,.ss-closing a:focus-visible{outline:3px solid currentColor;outline-offset:3px}.ss-tool [aria-invalid=true]{border:3px solid #941538}.ss-tool [role=alert]{color:#941538;font-weight:700}.ss-tool [data-state=success]{animation:arrive 180ms ease-out}@keyframes arrive{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:none}}@media(prefers-reduced-motion:reduce){.ss-tool [data-state=success],button{animation:none;transition:none;transform:none}}",
-  "qualityData": {"cloudUploads":false,"retentionDays":0,"donation":false},
+  "qualityData": {
+    "cloudUploads": false,
+    "retentionDays": 0,
+    "donation": false
+  },
   "qualityContractVersion": "site-factory-v2.1@2.1.0",
   "runtimeCapabilityTruth": {
-  "executableCapabilityIds": [
-    "sound-takes"
+    "executableCapabilityIds": [
+      "sound-takes"
+    ],
+    "authE2E": false,
+    "billingE2E": false,
+    "backendMode": "WORKER_REQUIRED"
+  },
+  "fontLinks": [
+    "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&display=swap",
+    "https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;700&display=swap"
   ],
-  "authE2E": false,
-  "billingE2E": false,
-  "backendMode": "WORKER_REQUIRED"
-},
-  "fontLinks": ["https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;700&display=swap"],
   "ogImage": null,
   "brandLogo": "/brand/logo.svg",
   "footerGroups": [
-  {
-    "title": "Sound effects",
-    "links": [
-      {
-        "label": "Generator",
-        "href": "/"
-      },
-      {
-        "label": "Pricing",
-        "href": "/pricing/"
-      },
-      {
-        "label": "About",
-        "href": "/about/"
-      },
-      {
-        "label": "Contact",
-        "href": "/contact/"
-      }
-    ]
-  },
-  {
-    "title": "Policies",
-    "links": [
-      {
-        "label": "Privacy",
-        "href": "/privacy/"
-      },
-      {
-        "label": "Terms",
-        "href": "/terms/"
-      },
-      {
-        "label": "Cookies",
-        "href": "/cookies/"
-      }
-    ]
-  }
-],
+    {
+      "title": "Sound effects",
+      "links": [
+        {
+          "label": "Generator",
+          "href": "/"
+        },
+        {
+          "label": "Pricing",
+          "href": "/pricing/"
+        },
+        {
+          "label": "About",
+          "href": "/about/"
+        },
+        {
+          "label": "Contact",
+          "href": "/contact/"
+        }
+      ]
+    },
+    {
+      "title": "Policies",
+      "links": [
+        {
+          "label": "Privacy",
+          "href": "/privacy/"
+        },
+        {
+          "label": "Terms",
+          "href": "/terms/"
+        },
+        {
+          "label": "Cookies",
+          "href": "/cookies/"
+        }
+      ]
+    }
+  ],
   "footerNote": "An independent site run by its owner."
 }
